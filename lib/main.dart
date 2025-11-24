@@ -200,5 +200,5 @@ class Images {
       ),
     );
     return imagePaths;
-  }
+  }}
 }
